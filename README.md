@@ -1,4 +1,4 @@
-# AI Roadmap 2026 - Python for AI 🐍🤖
+# Python for AI 🐍🤖
 
 | Category | Topics to Learn | Key Points / Focus |
 |---|---|---|
