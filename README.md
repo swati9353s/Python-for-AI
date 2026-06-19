@@ -1,918 +1,250 @@
-# Python for AI 🚀
+# AI Roadmap 2026 - Python for AI 🐍🤖
 
-## Python
-
----
-
-# Python Core Fundamentals
-
-## Python Syntax, Indentation, Code Style (PEP8)
-
-- Python syntax rules
-- Indentation
-- Writing clean Python code
-- PEP8 coding guidelines
-
----
-
-## Variables, Data Types, Type Casting
-
-Topics:
-
-- Variables
-- Integer
-- Float
-- String
-- Boolean
-- None
-- Type conversion
+| Category | Topics to Learn | Key Points / Focus |
+|---|---|---|
+| **Python Core Fundamentals** | Python Syntax | Syntax rules, indentation, code structure |
+| | PEP8 | Python coding style, clean code practices |
+| | Variables | Creating variables, naming conventions |
+| | Data Types | int, float, string, bool, None |
+| | Type Casting | int(), float(), str(), bool() |
+| | Input / Output | input(), print() |
+| | Comments | Single line and multi-line comments |
+| | Docstrings | Function and class documentation |
+| | Control Flow | if, elif, else |
+| | Loops | for loop, while loop, break, continue, pass |
+| | Functions | Arguments, return values, scope |
+| | Lambda Functions | Anonymous functions |
+| | Comprehensions | List, dictionary, set comprehensions |
 
 ---
 
-## Input / Output, Comments, Docstrings
+# Built-in Data Structures
 
-Topics:
-
-- Taking user input
-- Printing output
-- Single line comments
-- Multi-line comments
-- Documentation strings
-
----
-
-## Control Flow
-
-### if / else
-
-- Conditional statements
-- Nested conditions
-- Logical operators
-
-
-### Loops
-
-- for loop
-- while loop
-- Loop control:
-  - break
-  - continue
-  - pass
-
----
-
-## Functions
-
-Topics:
-
-- Creating functions
-- Function arguments
-- Return values
-- Default arguments
-- Keyword arguments
-- Scope
-
----
-
-## Lambda Functions
-
-Topics:
-
-- Anonymous functions
-- Single expression functions
-- Using lambda with:
-  - map
-  - filter
-  - reduce
-
----
-
-## List / Dict / Set Comprehensions
-
-Topics:
-
-- List comprehension
-- Dictionary comprehension
-- Set comprehension
-- Conditional comprehensions
-
-
----
-
-# Built-in Data Structures (Must Master)
-
-## Lists
-
-Topics:
-
-- Creating lists
-- Indexing
-- Slicing
-- Adding elements
-- Removing elements
-- append()
-- extend()
-- insert()
-- remove()
-- pop()
-- Sorting
-
-
----
-
-## Tuples
-
-Topics:
-
-- Tuple creation
-- Tuple indexing
-- Tuple slicing
-- Immutable nature
-- Packing and unpacking
-
-
----
-
-## Sets
-
-Topics:
-
-- Creating sets
-- Unique values
-- Set operations:
-  - union
-  - intersection
-  - difference
-
-
----
-
-## Dictionaries
-
-Topics:
-
-- Key-value pairs
-- Accessing values
-- Updating dictionary
-- Dictionary methods
-- Nested dictionaries
-
-
----
-
-## Strings
-
-Topics:
-
-- String creation
-- String indexing
-- String slicing
-- String formatting
-- String methods
-- String immutability
-
+| Topic | Learn |
+|---|---|
+| Lists | Creation, indexing, slicing, append(), extend(), insert(), remove(), pop(), sorting |
+| Tuples | Immutable data, packing, unpacking |
+| Sets | Unique values, union, intersection, difference |
+| Dictionaries | Key-value pairs, methods, nested dictionaries |
+| Strings | Indexing, slicing, formatting, methods, immutability |
 
 ---
 
 # Pythonic Thinking
 
-## Iterators and Generators
-
-Topics:
-
-- Iterable objects
-- Iterator protocol
-- iter()
-- next()
-- Generator functions
-- yield keyword
-
-
----
-
-## zip, enumerate, map, filter, reduce
-
-### zip()
-
-Combine multiple iterables
-
-
-### enumerate()
-
-Get index with values
-
-
-### map()
-
-Apply function to items
-
-
-### filter()
-
-Filter elements
-
-
-### reduce()
-
-Reduce values into one result
-
+| Topic | Learn |
+|---|---|
+| Iterators | Iterable vs iterator, iter(), next() |
+| Generators | yield keyword, lazy execution |
+| zip() | Combine multiple iterables |
+| enumerate() | Index + value iteration |
+| map() | Apply function to elements |
+| filter() | Filter values |
+| reduce() | Reduce collection into single value |
+| Shallow Copy | Copy references |
+| Deep Copy | Copy complete objects |
+| Mutability | Lists, dictionaries, sets |
+| Immutability | Strings, tuples, numbers |
+| *args | Variable positional arguments |
+| **kwargs | Variable keyword arguments |
 
 ---
 
-## Shallow vs Deep Copy
-
-Topics:
-
-- Copying objects
-- Reference behavior
-- copy()
-- deepcopy()
-
-
----
-
-## Mutability vs Immutability
-
-Mutable:
-
-- List
-- Dictionary
-- Set
-
-
-Immutable:
-
-- Integer
-- Float
-- String
-- Tuple
-
-
----
-
-## *args and **kwargs
-
-Topics:
-
-- Variable number of arguments
-- Positional arguments
-- Keyword arguments
-
-
----
-
-# Object-Oriented Programming (OOP)
-
-## Classes and Objects
-
-Topics:
-
-- Creating classes
-- Creating objects
-- Attributes
-- Methods
-
-
----
-
-## Constructors (__init__)
-
-Topics:
-
-- Object initialization
-- Constructor execution
-- Instance creation
-
-
----
-
-## Instance vs Class Variables
-
-Instance variables:
-
-- Belong to object
-
-
-Class variables:
-
-- Shared among objects
-
-
----
-
-## Methods and Dunder Methods
-
-Topics:
-
-- Instance methods
-- Class methods
-- Static methods
-
-
-Dunder methods:
-
-- __init__
-- __str__
-- __len__
-- __add__
-
-
----
-
-## Inheritance and Method Overriding
-
-Topics:
-
-- Parent class
-- Child class
-- Reusing code
-- Overriding methods
-
-
----
-
-## Polymorphism
-
-Topics:
-
-- Same interface
-- Different behavior
-- Method overriding
-
-
----
-
-## Encapsulation & Abstraction
-
-Encapsulation:
-
-- Data hiding
-- Access control
-
-
-Abstraction:
-
-- Hiding implementation details
-- Abstract classes
-
-
----
-
-## Dataclasses (@dataclass)
-
-Topics:
-
-- Simplifying class creation
-- Automatic methods
-- Data containers
-
+# Object-Oriented Programming
+
+| Topic | Learn |
+|---|---|
+| Classes | Creating classes |
+| Objects | Creating instances |
+| Constructor | __init__ method |
+| Instance Variables | Object-specific data |
+| Class Variables | Shared variables |
+| Methods | Instance, class, static methods |
+| Dunder Methods | __init__, __str__, __len__, __add__ |
+| Inheritance | Parent-child relationship |
+| Method Overriding | Changing parent behavior |
+| Polymorphism | Same interface, different implementation |
+| Encapsulation | Data hiding |
+| Abstraction | Hiding implementation details |
+| Dataclass | Simplified data classes |
 
 ---
 
 # Error Handling & Debugging
 
-## Exceptions
-
-Topics:
-
-- try
-- except
-- finally
-- raise
-
-
----
-
-## Custom Exceptions
-
-Topics:
-
-- Creating own exceptions
-- Exception inheritance
-
-
----
-
-## Common Runtime Errors
-
-Examples:
-
-- TypeError
-- ValueError
-- IndexError
-- KeyError
-- FileNotFoundError
-
+| Topic | Learn |
+|---|---|
+| Exceptions | try, except, finally |
+| Raising Errors | raise keyword |
+| Custom Exceptions | Creating own exception classes |
+| Common Errors | TypeError, ValueError, IndexError, KeyError |
+| Debugging | breakpoint(), pdb, traceback |
 
 ---
 
 # Modules, Packages & Environments
 
-## Import System
-
-Topics:
-
-- import
-- from import
-- as keyword
-
-
----
-
-## Creating Modules and Packages
-
-Topics:
-
-- Python files as modules
-- Package structure
-- __init__.py
-
-
----
-
-## Virtual Environments
-
-Topics:
-
-- venv
-- conda
-- Environment isolation
-
-
----
-
-## Dependency Management
-
-Topics:
-
-- pip
-- requirements.txt
-- poetry
-
-
----
-
-## Understanding __main__
-
-Topics:
-
-- __name__
-- __main__
-- Script execution
-
+| Topic | Learn |
+|---|---|
+| Import System | import, from, as |
+| Modules | Python files as reusable modules |
+| Packages | Collection of modules |
+| Virtual Environment | venv, conda |
+| Dependencies | pip install |
+| requirements.txt | Package tracking |
+| Poetry | Dependency management |
+| __main__ | Script execution control |
 
 ---
 
 # File Handling & Serialization
 
-## Reading/Writing Text Files
-
-Topics:
-
-- open()
-- read()
-- write()
-- with statement
-
-
----
-
-## CSV Handling
-
-Topics:
-
-- Reading CSV
-- Writing CSV
-- csv module
-
-
----
-
-## JSON Handling
-
-Topics:
-
-- JSON parsing
-- Serialization
-- Deserialization
-
-
----
-
-## Pickle
-
-Topics:
-
-- Object serialization
-- Saving Python objects
-
-Pros:
-
-- Easy object storage
-
-Cons:
-
-- Security risks
-
-
----
-
-## Working with Directories
-
-Libraries:
-
-- os
-- pathlib
-
-
-Topics:
-
-- File paths
-- Creating folders
-- Listing files
-
-
----
-
-## Logging to Files
-
-Topics:
-
-- logging module
-- Log levels
-- File logging
-
+| Topic | Learn |
+|---|---|
+| Text Files | read(), write(), with open() |
+| CSV | Reading and writing CSV files |
+| JSON | Serialization and deserialization |
+| Pickle | Object serialization, security concerns |
+| os | File and directory handling |
+| pathlib | Modern path handling |
+| Logging | Writing application logs |
 
 ---
 
 # Numerical Computing (AI Foundation)
 
-# NumPy
-
-Topics:
-
-- Arrays
-- Shapes
-- Data types
-- Array operations
-
-
----
-
-## Broadcasting
-
-Topics:
-
-- Shape compatibility
-- Automatic expansion
-- Vector operations
-
-
----
-
-## Vectorized Operations
-
-Topics:
-
-- Avoiding loops
-- Fast numerical operations
-
-
----
-
-## Linear Algebra Basics
-
-Topics:
-
-- Matrix
-- Vector
-- Dot product
-- Matrix operations
-
-
----
-
-## Random Sampling
-
-Topics:
-
-- Random numbers
-- Seeds
-- Sampling
-
+| Topic | Learn |
+|---|---|
+| NumPy Arrays | Creating arrays |
+| Shape | Dimensions of arrays |
+| dtype | Data types |
+| Broadcasting | Operating on different shapes |
+| Vectorization | Fast array operations |
+| Linear Algebra | Matrix, vectors, dot product |
+| Random Sampling | Random numbers, seeds |
 
 ---
 
 # Data Analysis & Manipulation
 
-# Pandas
-
-## Series and DataFrames
-
-Topics:
-
-- Series
-- DataFrame
-- Loading data
-
-
----
-
-## Indexing & Filtering
-
-Topics:
-
-- Selecting rows
-- Selecting columns
-- Conditions
-
+| Topic | Learn |
+|---|---|
+| Pandas Series | One-dimensional data |
+| DataFrame | Table-like data |
+| Indexing | Selecting rows and columns |
+| Filtering | Conditional selection |
+| GroupBy | Grouping data |
+| Aggregation | sum(), mean(), count() |
+| Missing Values | isnull(), fillna(), dropna() |
+| Merge | Combining datasets |
+| Join | Database-style joins |
+| Time Series | Dates, resampling |
 
 ---
 
-## GroupBy & Aggregation
+# Data Visualization
 
-Topics:
+| Library | Learn |
+|---|---|
+| Matplotlib | Basic plotting library |
+| Seaborn | Statistical visualization |
 
-- Grouping data
-- sum()
-- mean()
-- count()
-
-
----
-
-## Missing Values Handling
-
-Topics:
-
-- Detect missing data
-- Remove missing values
-- Fill missing values
-
+| Plot | Purpose |
+|---|---|
+| Line Plot | Trends over time |
+| Bar Chart | Compare categories |
+| Histogram | Data distribution |
+| Scatter Plot | Relationship between variables |
+| Box Plot | Outlier detection |
+| Heatmap | Correlation |
+| Pairplot | Feature relationships |
 
 ---
 
-## Merging & Joining
+# Standard Library (High ROI)
 
-Topics:
-
-- Merge datasets
-- Join tables
-- Combining data
-
-
----
-
-## Time-Series Basics
-
-Topics:
-
-- Dates
-- Time indexes
-- Resampling
-
+| Module | Usage |
+|---|---|
+| os | Files, folders, environment variables |
+| sys | Python runtime, arguments |
+| pathlib | Path operations |
+| datetime | Date and time |
+| time | Sleep and timing |
+| math | Mathematical functions |
+| random | Random values |
+| logging | Application logging |
 
 ---
 
-# Data Visualization (Essential)
-
-# Matplotlib
-
-Topics:
-
-- Line plots
-- Bar charts
-- Histograms
-- Scatter plots
-
-
----
-
-# Seaborn
-
-Topics:
-
-- Statistical visualization
-- Better styling
-- DataFrame plotting
-
-
----
-
-# Plot Types for EDA
-
-Important plots:
-
-- Histogram
-- Box plot
-- Scatter plot
-- Heatmap
-- Pairplot
-
-
----
-
-# Standard Library (High ROI Parts)
-
-## os
-
-- Files
-- Directories
-- Environment variables
-
-
----
-
-## sys
-
-- Python interpreter
-- Command line arguments
-
-
----
-
-## pathlib
-
-- Modern path handling
-
-
----
-
-## datetime
-
-- Date handling
-- Time operations
-
-
----
-
-## time
-
-- Delays
-- Execution timing
-
-
----
-
-## math
-
-- Mathematical functions
-
-
----
-
-## random
-
-- Random values
-- Sampling
-
-
----
-
-## logging
-
-- Application logs
-- Debugging
-
-
----
-
-# Asynchronous & Parallel Python
-
-## Multithreading vs Multiprocessing
-
-Multithreading:
-
-- I/O operations
-- Network calls
-
-
-Multiprocessing:
-
-- CPU intensive tasks
-
-
----
-
-## async / await
-
-Topics:
-
-- Coroutines
-- Event loop
-- Async functions
-
-
----
-
-## Async I/O Basics
-
-Topics:
-
-- Non-blocking operations
-- Concurrent API calls
-
-
----
-
-## When to Use Each
-
-Use:
-
-Async:
-
-- APIs
-- Database calls
-
-
-Threading:
-
-- Waiting operations
-
-
-Multiprocessing:
-
-- Heavy computation
-
+# Async & Parallel Python
+
+| Topic | Learn |
+|---|---|
+| Multithreading | Multiple threads, I/O tasks |
+| Multiprocessing | CPU parallel execution |
+| GIL | Python execution lock |
+| async | Asynchronous functions |
+| await | Pause and resume tasks |
+| Coroutines | Async functions |
+| Async I/O | Non-blocking operations |
+| Event Loop | Managing async tasks |
 
 ---
 
 # Other Python Libraries
 
-# FastAPI
-
-Topics:
-
-- Creating APIs
-- Routes
-- GET/POST requests
-- Async endpoints
-
+| Library | Purpose |
+|---|---|
+| FastAPI | Building APIs |
+| Pydantic | Data validation |
 
 ---
 
-# Pydantic
+# FastAPI Topics
 
-Topics:
-
-- Data validation
-- Models
-- Type checking
-
-
----
-
-# Production-Ready Python Mindset
-
-## Writing Clean Readable Code
-
-Topics:
-
-- Naming conventions
-- Code organization
-- Best practices
-
+| Topic | Learn |
+|---|---|
+| Routes | API endpoints |
+| GET | Fetch data |
+| POST | Create data |
+| PUT | Update data |
+| DELETE | Remove data |
+| Async APIs | Non-blocking APIs |
+| Request Validation | Using Pydantic |
 
 ---
 
-## Modular Design
+# Pydantic Topics
 
-Topics:
-
-- Reusable components
-- Project structure
-
-
----
-
-## Logging & Monitoring Mindset
-
-Topics:
-
-- Tracking errors
-- Debug information
-- Production monitoring
-
+| Topic | Learn |
+|---|---|
+| BaseModel | Creating schemas |
+| Validation | Checking input data |
+| Type Conversion | Automatic conversion |
+| Nested Models | Complex JSON structures |
 
 ---
 
-## Reading Other People's Code
+# Production Ready Python
 
-Skills:
-
-- Understanding projects
-- Debugging
-- Improving existing code
-
+| Topic | Learn |
+|---|---|
+| Clean Code | Readable and maintainable code |
+| Modular Design | Reusable components |
+| Logging | Monitoring applications |
+| Debugging | Finding issues |
+| Code Reading | Understanding existing projects |
 
 ---
 
-# Goal
+# Final Goal
 
-Master Python for:
+Prepare Python skills required for:
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- LLM Applications
-- AI Engineering
+| Area | Usage |
+|---|---|
+| AI | Building AI applications |
+| ML | Data processing and models |
+| Data Science | Analysis and visualization |
+| LLM Apps | APIs, agents, automation |
+| Backend | Production services |
